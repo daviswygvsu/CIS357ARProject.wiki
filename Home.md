@@ -1,7 +1,4 @@
-Wyatt Davis and Sarah Rockow
-CIS 357.01
-10 December 2021
-Final Project
+Here is a Google Doc with screenshots included: https://docs.google.com/document/d/1MMeoEpYuQkLMnbxZE6RehQQHry-196USr4hQUBv4D-I/edit#. 
 
 # Overview
 
@@ -45,8 +42,6 @@ The “ux” folder for this project contains some unnecessary components as it 
 # Application Files
 ## Manifest
 The Manifest file has the default activities and intents, but it also includes some features and permissions which are essential for ARCore. The following permissions are for using the camera to place objects and recognize the surroundings, the Internet to load models, and for OpenGLES to function properly.
-[[images/Manifest.png]]
-
 
 ## Activity
 The Activity file contains the opening scene which gives ARCore time to load the actual surroundings and start recognizing surfaces. Its main purpose is to serve as a buffer. 
