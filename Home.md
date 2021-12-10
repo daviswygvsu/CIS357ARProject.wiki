@@ -50,7 +50,7 @@ The “ux” folder for this project contains some unnecessary components as it 
 # Application Files
 ## Manifest
 The Manifest file has the default activities and intents, but it also includes some features and permissions which are essential for ARCore. The following permissions are for using the camera to place objects and recognize the surroundings, the Internet to load models, and for OpenGLES to function properly.
-![Manifest File](https://ibb.co/9gTbPd3)
+![Manifest](https://ibb.co/9gTbPd3)
 
 
 ## Activity
@@ -59,10 +59,11 @@ The Activity file contains the opening scene which gives ARCore time to load the
 ## MainFragment
 The MainFragment file holds the actionable code. It holds the renderers, the view, and the activity. 
 These are the imports for the MainFragment file. Except for ‘com.google.ar.core.Anchor,’ all of the imports were included in the supported Scene View repository. 
-![imports](https://ibb.co/h98Yxx9)
+![](https://ibb.co/h98Yxx9)
+
 
 ## Private variables
-![variables](https://ibb.co/gwkPyxy)
+![Private Variables Screenshot](https://ibb.co/gwkPyxy)
 
 ### OnViewCreated()
 ![onViewCreated](https://ibb.co/fNjWpfK)
