@@ -1,8 +1,3 @@
-
-
-
-
-
 Wyatt Davis and Sarah Rockow
 CIS 357.01
 10 December 2021
@@ -50,7 +45,7 @@ The “ux” folder for this project contains some unnecessary components as it 
 # Application Files
 ## Manifest
 The Manifest file has the default activities and intents, but it also includes some features and permissions which are essential for ARCore. The following permissions are for using the camera to place objects and recognize the surroundings, the Internet to load models, and for OpenGLES to function properly.
-![Manifest](https://ibb.co/9gTbPd3)
+[images/Manifest.png]
 
 
 ## Activity
